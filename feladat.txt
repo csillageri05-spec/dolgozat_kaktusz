@@ -1,0 +1,11 @@
+Elkészítendő két oldal: A megismerésük és a Galéria oldal. 
+
+Az oldal legyen reszponzív! A menü pontok kerüljenek egymás alá, valamint a képek kerüljenek két oszlopba, valamint az aside elem kerüljön az article alá. 
+
+A menü viselkedését is old meg (fölé viszem az egeret, változik a háttérszín.)!
+
+A menü betűi legyenek vastag betűsek!
+
+A cím betű legyenek ritkítottak (2pt), a betűtípus Garamond, illetve valamilyen talpas betű. 
+
+A kész feladatot töltsd fel githubra, és github és github Pages linket kérek szépen!

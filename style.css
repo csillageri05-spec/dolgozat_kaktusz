@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+}
+header{
+    text-align: center;
+    color: white;
+    background-color: aqua;
+    border: blue solid 2px;
+    
+}
+body{
+    background-color: white;
+    display: grid;
+    gap: 10px
+    
+    
+    
+}
+
+nav{
+    padding: 15px;
+    background-color: blue;
+    color: yellow;
+    font-weight: bold;
+    font-style: normal;
+    border-radius: 5px;
+   
+}
+aside{
+    border: solid blue;
+    border-radius: 5px;
+
+}
+article{
+    background-color: aqua;
+    border: solid blue;
+    border-radius: 5px;
+}
+footer{
+    padding: 20px;
+    text-align: center;
+    background-color: aqua;
+    color: white;
+    border: solid blue;
+}
+@media screen{
+    nav :hover{
+    background-color: aqua;
+}}
